@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yagah1.github.io/yagah1Mworks/sitemap.xml
