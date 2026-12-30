@@ -107,3 +107,13 @@ License
 
 This project is open-source – feel free to use, modify, and share.
 Other sequences by the author https://github.com/yagah1/yagah1Mworks/blob/31cdae2ba71a137e26f542feb12bd8874a822721/Fibonacci-gap-sequence.md
+
+---
+
+## Gradient-Pair Method (GPM) — 2026
+
+Calculus-based construction for solving quadratic, cubic, and higher-degree equations and mapping symmetry.
+
+- **Paper (Zenodo DOI):** https://doi.org/10.5281/zenodo.24976678
+- **Code & Classroom Worksheet:** https://github.com/yagah1/gradient-pair-method
+- **Release v1.0.0:** https://github.com/yagah1/gradient-pair-method/releases/tag/v1.0.0
